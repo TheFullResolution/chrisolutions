@@ -1,4 +1,4 @@
-# Chrisolutions — Hackathon Game Jam
+# Christomization — Hackathon Game Jam
 
 A 2-hour game jam where small groups build a game starring **Chris**, our PM, using a stack that was deliberately chosen *for* you: **Phaser 4 + TypeScript + Vite**.
 

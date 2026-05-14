@@ -1,4 +1,5 @@
 import { Scene } from 'phaser';
+import { CATEGORIES, CLOTHING, itemKey, itemUrl } from '../clothing';
 
 export class Preloader extends Scene
 {
@@ -22,10 +23,16 @@ export class Preloader extends Scene
 
     preload ()
     {
-        this.load.image('chris', 'chris/normal-chris.png');
-        this.load.image('chris-super', 'chris/super-chris.png');
-        this.load.image('chris-french', 'chris/french-chris.png');
-        this.load.image('chris-after-hours', 'chris/after-hours-chris.png');
+        this.load.image('chris', 'assets/chris.png');
+        this.load.image('jumpscare', 'assets/jumpscare/jumpscare.png');
+
+        this.load.audio('bgm', 'music/music.mp3');
+
+        for (const category of CATEGORIES) {
+            for (const filename of CLOTHING[category]) {
+                this.load.image(itemKey(category, filename), itemUrl(category, filename));
+            }
+        }
     }
 
     create ()

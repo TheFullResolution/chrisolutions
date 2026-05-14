@@ -1,4 +1,4 @@
-# Chrisolutions — Hackathon Guide for Claude
+# Christomization — Hackathon Guide for Claude
 
 This repo is a 2-hour hackathon kit. Teammates (mostly Python/backend engineers) clone a fork and build a game starring **Chris**, our PM. The stack — **Phaser 4 + TypeScript + Vite** — was chosen on purpose; nobody is expected to know it going in or coming out. The point is to see how far we can get collaborating with you, Claude, without the usual backend constraints.
 
